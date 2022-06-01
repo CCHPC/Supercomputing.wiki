@@ -1,6 +1,6 @@
 Super Computing (Summer 2022)
 
-* Setting up Github account - if required
+* Setting up Github account - if required[Github][Github]
 
 * Setting up Global Protection VPN Client
 
