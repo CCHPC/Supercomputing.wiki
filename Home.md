@@ -6,6 +6,8 @@ Super Computing (Summer 2022)
 
 * Logging into Titan Supercomputer for personal PC
 
+* [Cloning] the [Supercomputing](https://github.com/CCHPC/Supercomputing) repository into your filespace on Titan
+
 
 
 
