@@ -1,10 +1,18 @@
 To "clone" this repository into your account on Titan:
 
 * Change to your home directory
-`cd`
+```
+cd
+```
 * Make a high level directory to hold the repository (I'll call it `Codes`)
-`mkdir Codes`
+```
+mkdir Codes
+```
 * Change into this directory
-`cd Codes`
+```
+cd Codes
+```
 * Clone the repository
-`git clone https://github.com/CCHPC/Supercomputing.git`
+```
+git clone https://github.com/CCHPC/Supercomputing.git
+```
