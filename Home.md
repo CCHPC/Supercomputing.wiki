@@ -6,6 +6,8 @@ Super Computing (Summer 2022)
 
 * [Install VIM editor](https://www.vim.org/download)
 
+* [VI Editor Commands](https://phoenixnap.com/kb/vim-commands-cheat-sheet#ftoc-heading-10) 
+
 * Setting up Global Protection VPN Client
 
 * Logging into Titan Supercomputer for personal PC
