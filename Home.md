@@ -2,7 +2,7 @@ Super Computing (Summer 2022)
 
 * Setting up Github account - if required [Github](https://github.com)
 
-* Linux Command  
+* [Linux Commands Cheat Sheet](https://linuxconfig.org/linux-commands-cheat-sheet)  
 
 * Setting up Global Protection VPN Client
 
