@@ -4,6 +4,8 @@ Super Computing (Summer 2022)
 
 * [Linux Commands Cheat Sheet](https://linuxconfig.org/linux-commands-cheat-sheet)  
 
+* [Install VIM editor](https://www.vim.org/download)
+
 * Setting up Global Protection VPN Client
 
 * Logging into Titan Supercomputer for personal PC
